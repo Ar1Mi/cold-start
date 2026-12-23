@@ -7,7 +7,7 @@
     "dev": "vite --port 5188 --strictPort",
     "build": "vite build",
     "preview": "vite preview --port 5189",
-    "test": "node --test test/"
+    "test": "node --test test/core.test.js"
   },
   "dependencies": {
     "three": "^0.188.0"
